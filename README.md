@@ -1,5 +1,6 @@
 # xp-game
 Sobre o projeto
+
 O projeto consiste em um sistema de jogo baseado em XP, onde informamos o nome do herói e sua pontuação de experiência para descobrir o seu nível, que vai de Ferro até Radiante. Desenvolvido como parte do desafio da DIO.
 
 Tecnologias e conceitos utilizados

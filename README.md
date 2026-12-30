@@ -1,15 +1,20 @@
-# xp-game
-Sobre o projeto
+# Desafios de Lógica de Programação - DIO
 
-O projeto consiste em um sistema de jogo baseado em XP, onde informamos o nome do herói e sua pontuação de experiência para descobrir o seu nível, que vai de Ferro até Radiante. Desenvolvido como parte do desafio da DIO.
+## Sobre o projeto
+Repositório com os desafios práticos de lógica em Python desenvolvidos na DIO:
 
-Tecnologias e conceitos utilizados
-Python
-Variáveis e operadores
-Estrutura de decisão (if, elif, else)
-Laço de repetição (while)
+- **Fase 1 — Classificador de Nível de Herói (`xp.py`):** recebe o nome e o XP do herói para classificá-lo de Ferro até Radiante.
+- **Fase 2 — Calculadora de Partidas Rankeadas (`seu_arquivo_fase2.py`):** ___(escreva aqui em 1 frase o que a Fase 2 faz)___
 
-Como executar
-Baixe ou clone este repositório.
-No terminal, rode o comando: python3 xp.py
-Informe o nome e o XP do herói quando o programa pedir.
+## Tecnologias e conceitos utilizados
+- Python
+- Variáveis e operadores
+- Estrutura de decisão (`if`, `elif`, `else`)
+- Laço de repetição (`while`)
+- Funções (`def` e `return`)
+
+## Como executar
+1. Baixe ou clone este repositório.
+2. No terminal, rode o desafio que quiser testar:
+   - Fase 1: `python3 xp.py`
+   - Fase 2: `python3 xp_fase2.py`
